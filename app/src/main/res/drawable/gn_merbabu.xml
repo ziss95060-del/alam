@@ -1,0 +1,18 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="300"
+    android:viewportHeight="200">
+    <!-- Sky Background -->
+    <path
+        android:fillColor="#B0E0E6"
+        android:pathData="M0,0h300v200h-300z" />
+    <!-- Mountains -->
+    <path
+        android:fillColor="#3CB371"
+        android:pathData="M20,200 L150,50 L280,200 Z" />
+    <!-- Clouds -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M0,160 Q50,140 100,160 Q150,140 200,160 Q250,140 300,160 L300,200 L0,200 Z" />
+</vector>

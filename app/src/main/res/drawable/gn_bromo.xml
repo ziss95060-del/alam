@@ -1,0 +1,18 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="300"
+    android:viewportHeight="200">
+    <!-- Sunrise Sky -->
+    <path
+        android:fillColor="#FF7F50"
+        android:pathData="M0,0h300v200h-300z" />
+    <!-- Sun -->
+    <path
+        android:fillColor="#FFA500"
+        android:pathData="M150,110m-35,0a35,35 0 1,0 70,0a35,35 0 1,0 -70,0" />
+    <!-- Bromo Mountain Crater Base -->
+    <path
+        android:fillColor="#8B4513"
+        android:pathData="M10,200 L110,90 L150,110 L190,90 L290,200 Z" />
+</vector>
